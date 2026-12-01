@@ -1,6 +1,6 @@
 {
-  "name": "TraderDesk · Gerenciamento do trader",
-  "short_name": "TraderDesk",
+  "name": "Gestor Trader Inteligente",
+  "short_name": "Gestor Trader",
   "description": "Registre suas sessões, acompanhe metas e stop, e construa disciplina. Bônus do VPA Masterclass.",
   "lang": "pt-BR",
   "start_url": "./index.html",
