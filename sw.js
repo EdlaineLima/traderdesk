@@ -1,7 +1,7 @@
 // Gestor Trader Inteligente: guarda o app no aparelho para abrir sem internet.
 // Mostra a versão guardada na hora e busca a nova em segundo plano.
 // Ao publicar uma versão nova, troque o número abaixo.
-const CACHE = 'traderdesk-v7';
+const CACHE = 'traderdesk-v8';
 const ARQUIVOS = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './apple-touch-icon.png'];
 
 self.addEventListener('install', (e) => {
